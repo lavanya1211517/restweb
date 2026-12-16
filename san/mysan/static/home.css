@@ -1,0 +1,73 @@
+body
+{
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+}
+.id2
+{
+    background:rgb(221, 228, 8);
+    padding: 15px 5px;
+    width: 100%;
+    border: solid 3px black;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    margin: auto;
+    color: orange;
+}
+.id2 a
+{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+.homehead
+{
+    text-align: center;
+    font-size: 80px;
+    color: rgb(86, 46, 232);
+    margin-bottom: 10px;
+}
+.quote
+{
+    text-align: center;
+    font-size: 45px;
+    color: rgb(15, 98, 192);
+    margin-top: 0;
+}
+.spac
+{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 35px;
+    margin: 40px;
+    padding: 85px;
+}
+.footer
+{
+    background: rgb(173, 228, 8);
+    color: black;
+    text-align: center;
+    border: 3px solid black;
+    padding: 10px;
+    border-top: 3px solid black;
+    font-weight: bold;
+    margin-top: 50px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    position: fixed;
+}
+.img
+{
+    width: 360px;
+    height: 270px;
+    border: 3px;
+    border-radius: 10px;
+}

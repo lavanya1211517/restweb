@@ -1,0 +1,109 @@
+body
+{
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0 0 80px 0;
+}
+.id2
+{
+    background: rgb(22, 196, 77);
+    padding: 14px 5px;
+    width: 100%;
+    border: 2px solid black;
+    display: flex;
+    justify-content: space-evenly;
+}
+.id2 a
+{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+.Contact
+{
+    text-align: center;
+    font-size: 45px;
+    color: rgb(185, 19, 19);
+    margin-top: 50px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 5px black;
+}
+.contactbox
+{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 30px;
+}
+.subtitle
+{
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 5px black;
+}
+.card
+{
+    background: white;
+    width: 280px;
+    height: 220px;
+    text-align: center;
+    padding: 15px;
+    border: 3px solid rgb(14, 212, 234);
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px black;
+    transition: 0.3s;
+}
+.card h2
+{
+    color: darkorange;
+    font-size: 26px;
+    margin: 20px 0;
+}
+.message
+{
+    background: black;
+    color: white;
+    text-align: center;
+    width: 75%;
+    margin: 45px auto;
+    padding: 25px;
+    border: 4px solid orange;
+    border-radius: 15px;
+}
+.card p
+{
+    color: black;
+    font-size: 18px;
+    line-height: 1.5;
+}
+.message p
+{
+    font-size: 18px;
+    line-height: 1.5;
+}
+.message h2
+{
+    color: orange;
+    font-size: 30px;
+}
+.footer
+{
+    background: rgb(228, 8, 166);
+    color: black;
+    text-align: center;
+    border: 3px solid black;
+    padding: 10px;
+    font-weight: bold;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    position: fixed;
+}
