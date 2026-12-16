@@ -32,7 +32,6 @@ home.html
 ```
 <html>
     <head>
-        <title>Home</title>
         <link href="home.css" rel="stylesheet">
     </head>
     <body>
@@ -143,57 +142,52 @@ menu.html
         <div class="mainbox">
             <div class="box">
             <img src="chicken biryani.jpg" class="food">
-            <h3>Parotta</h3>
+            <h3>Chicken Biryani</h3>
             <h4>RS : 150</h4>
         </div>
         <div class="box">
-            <img src="chicken gravy.jpg" class="food">
-            <h3>Egg Biriyani</h3>
-            <h4>RS : 240</h4>
-        </div>
-        <div class="box">
             <img src="Crispy Balls.png" class="food">
-            <h3>Fried Rice(veg)</h3>
+            <h3>Crispy Balls</h3>
             <h4>RS :70 </h4>
         </div>
         <div class="box">
             <img src="fish fry.jpg" class="food">
-            <h3>Egg Rice</h3>
+            <h3>fish fry</h3>
             <h4>RS : 120</h4>
         </div>
         <div class="box">
             <img src="fish gravy.jpg" class="food">
-            <h3>Chapathi</h3>
+            <h3>fish gravy</h3>
             <h4>RS : 150</h4>
         </div>
         <div class="box">
             <img src="Naan.png" class="food">
-            <h3>Chapathi</h3>
+            <h3>Naan</h3>
             <h4>RS : 70</h4>
         </div>
         <div class="box">
             <img src="Noodles.png" class="food">
-            <h3>Chapathi</h3>
+            <h3>Noodles</h3>
             <h4>RS : 90</h4>
         </div>
         <div class="box">
             <img src="Paneer roll.png" class="food">
-            <h3>Chapathi</h3>
+            <h3>Paneer roll</h3>
             <h4>RS : 60</h4>
         </div>
         <div class="box">
             <img src="Pasta.jpg" class="food">
-            <h3>Chapathi</h3>
+            <h3>pasta</h3>
             <h4>RS : 110</h4>
         </div>
         <div class="box">
-            <img src="pizza.jpg" class="food">
-            <h3>Chapathi</h3>
+            <img src="pizza.png" class="food">
+            <h3>pizza</h3>
             <h4>RS : 320</h4>
         </div>
         <div class="box">
             <img src="Sandwich.png" class="food">
-            <h3>Chapathi</h3>
+            <h3>sandwich</h3>
             <h4>RS : 70</h4>
         </div>
         <footer class="footer"> 
@@ -437,7 +431,6 @@ contact.html
 ```
 <html>
     <head>
-        <title>Contact</title>
         <link href="contact.css" rel="stylesheet">
     </head>
     <body>
@@ -585,10 +578,9 @@ body
 ```
 
 ## OUTPUT:
-![alt text](<Screenshot (20).png>)
-![alt text](<Screenshot (21).png>)
-![alt text](<Screenshot (22).png>)
-![alt text](<Screenshot (23).png>)
-
+![alt text](<Screenshot (24).png>)
+![alt text](<Screenshot (25).png>)
+![alt text](<Screenshot (26).png>)
+![alt text](<Screenshot (27).png>)
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
